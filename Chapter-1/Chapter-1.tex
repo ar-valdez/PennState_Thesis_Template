@@ -1,0 +1,62 @@
+% !TEX root = ../YourName-Dissertation.tex
+
+\chapter{Introduction} \label{ch1}
+\graphicspath{ {Chapter-1/Figures} }
+
+\section{$\int{B}=g$}
+
+\lipsum[1-4]
+
+\begin{figure}[h!]
+\begin{center}
+\includegraphics[width=4.5in]{FigDemo.pdf}
+\caption{Caption.}
+\label{mc_ex}
+\end{center}
+\end{figure}
+
+
+\lipsum[1-4]
+
+\section{Outline of Dissertation}
+
+In the following, a brief outline of each chapter is given. Chapters 2, 4, and 5 are adapted from published work.
+
+% This prevents LaTeX from doing stupid things with fitting text into the dimensions of the page.
+{\let\oldtextunderscore\textunderscore\sloppypar%
+	\renewcommand{\textunderscore}{\oldtextunderscore\hspace{0pt}}%
+	\begin{enumerate}[\bf{Chapter} 1]
+		\setcounter{enumi}{1} % Make counter start at chapter 3
+		\item {\bf \nameref{ch2}} \\
+Describe Chapter 2
+	
+	\end{enumerate}
+	\begin{enumerate}[\bf{Appendix} A]
+		
+		\item {\bf \nameref{appenA}}\\
+		Supporting information for Chapter~\ref{ch4} is given.
+	\end{enumerate}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
