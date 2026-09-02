@@ -30,8 +30,9 @@ PSUThesisTemplate/
 For questions, suggestions, or corrections related to this template, please contact:
 
 **Andrés Valdez, Ph.D.**  
-Assistant Research Professor  
-Department of Biomedical Engineering  
+Assistant Teaching Professor.
+John and Willie Leone Family,
+Department of Energy and Mineral Engineering.
 Penn State University  
 
 Email: [arvaldez@psu.edu](mailto:abv5357@psu.edu)  
